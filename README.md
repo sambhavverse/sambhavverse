@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi 👋 Sambhav Sumang this side  
 
-<!--
-**sambhavverse/sambhavverse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💼 Data Analyst  
 
-Here are some ideas to get you started:
+Data Analyst skilled in Python, SQL, Excel & Power BI, specializing in data analysis, visualization, and transforming complex datasets into actionable insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧠 Core Skills  
+
+- **Languages:** Python, SQL  
+- **Data Analysis:** Pandas, NumPy  
+- **Visualization:** Matplotlib, Seaborn, Power BI  
+- **Tools & Platforms:** Excel, Jupyter Notebook, Git, GitHub  
+- **Core Concepts:** Data Cleaning, Data Visualization, Exploratory Data Analysis, Problem Solving  
+
+---
+
+### 🌐 Connect with Me  
+
+- 💼 LinkedIn: https://www.linkedin.com/in/sambhavsumang/   
+
+---
+
+### ⚡ About Me  
+
+- 🎓 BCA Student (2nd Year)  
+- 📊 Focused on Data Analysis & Visualization  
+- 🚀 Continuously improving analytical and problem-solving skills  
+
+---
+
+⭐ *Focused on delivering data-driven insights and continuously enhancing analytical expertise through practical problem-solving.*
